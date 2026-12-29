@@ -31,6 +31,10 @@ cd Estrutura_de_dados
 
 Depois, execute `./programa` no Linux e no macOS ou `programa.exe` no Windows. Os programas foram feitos no Windows; em outros sistemas, a limpeza da tela pode não funcionar.
 
+## Problema conhecido
+
+Compilados com versões recentes do g++, `fila` e `try_pilha_vector` podem ser encerrados com erro durante as operações, porque algumas funções não têm `return`.
+
 ## Autor
 
 **Gustavo Henrique Alves Maciel** · [GitHub](https://github.com/gus7avoh) · [LinkedIn](https://www.linkedin.com/in/gustavoham/)
